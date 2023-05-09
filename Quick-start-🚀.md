@@ -24,10 +24,11 @@ func _ready():
 	Discord_Activity.refresh() # Always refresh after changing the values!
 
 ```
-#### Then it will look similar to this: 
-<img src="/project/assets/ActivityPreview.svg" alt="Activity Preview" />
+**Then it will look similar to this:**
 
-### [Try a built demo](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/Demo-Export.zip)
+<img src="https://raw.githubusercontent.com/vaporvee/discord-sdk-godot/55f045ae25b785f0df75cc3e5fd56ef96aabb559/project/assets/ActivityPreview.svg">
+
+[**Try a built demo**](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/Demo-Export.zip)
 :incoming_envelope: Still questions? write an [issue](https://github.com/vaporvee/discord-sdk-godot/issues)! I'll answer very fast :)
 <br>
 <br>
