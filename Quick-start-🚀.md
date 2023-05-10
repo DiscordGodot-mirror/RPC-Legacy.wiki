@@ -28,7 +28,7 @@ func _ready():
 
 <img src="https://raw.githubusercontent.com/vaporvee/discord-sdk-godot/55f045ae25b785f0df75cc3e5fd56ef96aabb559/project/assets/ActivityPreview.svg">
 
-[**Try a built demo**](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/Demo-Export.zip)
+[**Try a built demo**](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/Demo-Export.zip)<br><br>
 :incoming_envelope: Still questions? write an [issue](https://github.com/vaporvee/discord-sdk-godot/issues)! I'll answer very fast :)
 <br>
 <br>
