@@ -12,4 +12,4 @@ Returns `Dictionary current_user`
 | discriminator | int | The "#1234" number after the name from a user |
 | id | int | The user's unique ID |
 | username | String | The Discord username (without discriminator) |
-| avatar_url | String | <details><summary>The url of the user's avatar</summary>also returns the correct url for the [default avatar](https://cdn.discordapp.com/embed/avatars/5.png). When `avatar`is empty a url will be generated out of `discriminator % 5`</details> |
+| avatar_url | String | <details><summary>The url of the user's avatar</summary>also returns the correct url for the [default avatar](https://cdn.discordapp.com/embed/avatars/5.png). When `avatar` is empty a url will be generated out of `discriminator % 5`</details> |
