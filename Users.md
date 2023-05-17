@@ -1,0 +1,15 @@
+# Get current user
+```gdscript
+discord_sdk.get_current_user()
+```
+Fetch information about the currently to the Discord client connected user account.
+
+Returns `Dictionary current_user`
+| **Key** | Type | Description |
+| --- | --- | --- |
+| avatar | String | The avatar hash of the Discord user |
+| is_bot | bool | If the user is a bot (when does this happen?) |
+| discriminator | int | The "#1234" number after the name from a user |
+| id | int | The user's unique ID |
+| username | String | The Discord username (without discriminator) |
+| avatar_url | String | <details><summary>The url of the user's avatar</summary>also returns the correct url for the [default avatar](https://cdn.discordapp.com/embed/avatars/5.png). When `avatar`is empty a url will be generated out of `discriminator % 5`</details> |
