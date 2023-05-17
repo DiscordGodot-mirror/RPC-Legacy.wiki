@@ -3,6 +3,8 @@
 
 Welcome to the wiki for Discord Game SDK for Godot addon!
 
+# Quick start
+
 1. [Download the addon](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/ADDON-Discord-SDK-Godot.zip/)
 2. Put the `addons/` folder in your Godot project
 3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". (if it doesn't show up restart  your project and try again)
