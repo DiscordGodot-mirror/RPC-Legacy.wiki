@@ -7,7 +7,7 @@ Welcome to the wiki for Discord Game SDK for Godot addon!
 
 1. [Download the addon](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/ADDON-Discord-SDK-Godot.zip/)
 2. Put the `addons/` folder in your Godot project
-3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". <sub>(also adds DiscordSDKLoader autoload wich should be ignored. It needs to run in the background)</sub>
+3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". <br><sub>(Also adds DiscordSDKLoader autoload wich should be ignored. It needs to run in the background to comunicate with the discord client)</sub>
 4. Restart your project
 5. Create an Application under https://discord.com/developers/applications and get the Application ID
 6. (optional) Set images under "Rich Presence" and "Art Assets" and remember the keys
