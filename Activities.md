@@ -1,6 +1,6 @@
 # Variables
 
-Anything of course begins with the `discord_sdk.` singleton e.g. `discord_sdk.app_id = <your Application ID>`
+Anything of course begins with `discord_sdk.` e.g. `discord_sdk.app_id = <your Application ID>`
 ### Rich presence
 
 | Name | Type | Description |
