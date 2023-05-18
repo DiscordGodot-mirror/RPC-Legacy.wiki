@@ -69,3 +69,14 @@ func _on_activity_spectate(secret):
 ```
 The Signal fires when someone spectates your Activity via an invite or spectate button in Discord.<br>
 **Given variable:** `String secret` Send the secret to your custom system to generate the other party values and make them the same as the target user.
+# Methods
+### Refresh
+After setting any variables you have to reload the SDK with this method
+```gdscript
+discord_sdk.refresh()
+```
+### Clear
+Disables the Activity comepletely and clears any discord_sdk related variables.
+```gdscript
+discord_sdk.clear()
+```
