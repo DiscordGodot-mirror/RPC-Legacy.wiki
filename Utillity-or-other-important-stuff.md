@@ -1,14 +1,4 @@
 # Methods 
-### Reload
-After setting any variables you have to reload the SDK with this method
-```gdscript
-discord_sdk.reload()
-```
-### Clear
-Disables the Activity comepletely and clears any discord_sdk related variables.
-```gdscript
-discord_sdk.clear()
-```
 ## Register game
 ### Register Steam
 Registers your game's Steam app id for the protocol `steam://run-game-id/<id>` when you are shipping your game on steam. Used when Discord wants to launch your game or to push the Discord overlay to your game.
