@@ -15,4 +15,4 @@ EditorPresence also rarely updates on client side. Your friends will see what yo
 <img width="500px" src="https://github.com/vaporvee/discord-sdk-godot/assets/80621863/72b85ea7-24f1-4136-b788-92590c165a55">
 <br>
 <br>
-⚠️ Warning: The EditorPresence is part of the addon wich loads directly on editor startup wich can sometimes cause crashes (only) while launching the editor.
+⚠️ Warning: The EditorPresence is a part of the addon wich loads directly on editor startup wich can sometimes cause crashes (only) while launching the editor.
