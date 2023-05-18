@@ -1,8 +1,10 @@
-# Get current user
+# Methods
+
+### Get current user
+Fetch information about the currently to the Discord client connected user account.
 ```gdscript
 discord_sdk.get_current_user()
 ```
-Fetch information about the currently to the Discord client connected user account.
 
 Returns `Dictionary current_user`
 | **Key** | Type | Description |
