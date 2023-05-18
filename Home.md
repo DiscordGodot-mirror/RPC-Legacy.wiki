@@ -1,4 +1,4 @@
- **⚠ INFORMATION:** The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated, and will not be added.
+ **⚠ INFORMATION:** The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated, and will not be added. However the rest is and will still be supported by Discord and maybe even gets an update (as said in a conversation with the support)
 |----------------------------------------------|
 
 Welcome to the wiki for Discord Game SDK for Godot addon!
