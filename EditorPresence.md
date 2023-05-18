@@ -9,7 +9,7 @@
 2. Go to the project settings
 3. and enable `DiscordSDK/EditorPresence/enabled`
 
-EditorPresence also rarely updates on client side. Your friends will see what you are doing in the exact second and even when your game has a Activity configured it pauses and switches directly to it when you hit the run project play buttons.
+EditorPresence also rarely updates on client side. Your friends will see what you are doing in the exact second even when its not updated for you. And even when your game has already a Activity configured it pauses and switches directly to it when you hit the run project play buttons.
 ***
 
 <img width="500px" src="https://github.com/vaporvee/discord-sdk-godot/assets/80621863/72b85ea7-24f1-4136-b788-92590c165a55">
