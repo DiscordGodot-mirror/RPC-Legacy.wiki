@@ -10,7 +10,7 @@ Welcome to the wiki for Discord Game SDK for Godot addon!
 3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". <br><sub>(Also adds DiscordSDKLoader autoload wich should be ignored. It needs to run in the background to comunicate with the Discord client)</sub>
 4. Restart your project
 5. Create an Application under https://discord.com/developers/applications and get the Application ID
-6. While you're here, head to the "OAuth2" section of your application and add http://127.0.0.1 as a redirect URI for your application.<br><sub>(Discord says you should do that but it doesn't change anything)</sub>
+6. While you're here, head to the "OAuth2" section of your application and add `http://127.0.0.1` as a redirect URI for your application.<br><sub>(Discord says you should do that but it doesn't change anything)</sub>
 7. (optional) Set images under "Rich Presence" and "Art Assets" and remember the keys
 ```gdscript
 extends Node
