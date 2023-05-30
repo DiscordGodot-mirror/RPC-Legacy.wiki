@@ -2,8 +2,8 @@
 |----------------------------------------------|
 
 To use anthing in the SDK you first need to set the app_id/Application ID with
-```
-discord_sdk.app_id = <your Application ID>
+```gdscript
+discord_sdk.app_id = #<your Application ID>
 ```
 
 # Quick start
