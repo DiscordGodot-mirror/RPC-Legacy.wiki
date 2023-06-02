@@ -1,7 +1,8 @@
 # Methods
 
 ### Get current user
-Fetch information about the currently to the Discord client connected user account.
+Fetch information about the currently to the Discord client connected user account.<br>
+Note: This doesn't return the proper values when the game is not fully connected to the Discord client. Give it its time!
 ```gdscript
 discord_sdk.get_current_user()
 ```
