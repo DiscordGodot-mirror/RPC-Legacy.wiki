@@ -1,7 +1,7 @@
  **⚠ INFORMATION:** The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated, and will not be added. However the rest is and will still be supported by Discord and maybe even gets an update (as said in a conversation with the support)
 |----------------------------------------------|
 
-**The plugin is currently being updated for Godot 4.1! The last 4.0 Release is to be found here: https://github.com/vaporvee/discord-sdk-godot/releases/tag/2.3**
+**The plugin is currently being updated for Godot 4.1! The last 4.0 Release can be found here: https://github.com/vaporvee/discord-sdk-godot/releases/tag/2.3**
 
 To use anthing in the SDK you first need to set the app_id/Application ID with
 ```gdscript
