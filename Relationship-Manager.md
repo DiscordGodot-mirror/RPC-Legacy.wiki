@@ -14,5 +14,4 @@ Type: `Dictionary`
 | Name | Type | Description |
 | --- | --- | --- |
 | "status" | String | <details><summary>The user status:</summary>`"Offline"`<br>`"Online"`<br>`"Idle"`<br>`"DoNotDisturb"`<br>`"NotAvailable"`<br>
-| "activity" | Dictionary | All [activity](https://github.com/vaporvee/discord-sdk-godot/wiki/Activities) values and the `"name"` of the activity |
-</details> |
+| "activity" | Dictionary | All [activity](https://github.com/vaporvee/discord-sdk-godot/wiki/Activities) values and the `"name"` of the activity</details> |
