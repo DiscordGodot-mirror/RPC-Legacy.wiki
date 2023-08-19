@@ -47,7 +47,7 @@ Returns the relationship between the current user and the `user_id`
 ```gdscript
 discord_sdk.get_relationship(user_id)
 ```
-**Taken variable:** `int user_id`
+**Taken variable:** `int user_id`<br>
 **Given variable:** `Dictionary relationship`
 
 ### Get all relationships
