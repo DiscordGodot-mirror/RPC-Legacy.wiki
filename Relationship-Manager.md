@@ -15,3 +15,29 @@ Type: `Dictionary`
 | --- | --- | --- |
 | "status" | String | <details><summary>The user status:</summary>`"Offline"`<br>`"Online"`<br>`"Idle"`<br>`"DoNotDisturb"`<br>`"NotAvailable"`<br>
 | "activity" | Dictionary | All [activity](https://github.com/vaporvee/discord-sdk-godot/wiki/Activities) values and the `"name"` of the activity</details> |
+
+# Signals
+
+### Relationship init
+**Connect it with:**
+```gdscript
+discord_sdk.connect("relationships_init",_on_relationships_init)
+```
+**Add it in your gdscript as function:**
+```gdscript
+func _on_relationships_init():
+```
+The Signal fires when Discord is ready to offer relationship information.<br>
+
+### Updated relationship
+**Connect it with:**
+```gdscript
+discord_sdk.connect("updated_relationship",_on_updated_relationship)
+```
+**Add it in your gdscript as function:**
+```gdscript
+func _on_updated_relationship(relationship):
+```
+The Signal fires when a user in the Relationships list of the current user updated any user information.<br>
+For example activity details update, avatar update, username update, online, offline etc...<br>
+**Given variable:** `Dictionary relationship`
