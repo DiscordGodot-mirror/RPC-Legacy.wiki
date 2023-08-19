@@ -1,4 +1,4 @@
- **⚠ INFORMATION:** The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated, and will not be added. However the rest is and will still be supported by Discord.
+ **⚠ INFORMATION:** The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated, and will not be added. <br> However the rest is and will still be supported by Discord.
 |----------------------------------------------|
 
 **[![apple](https://github.com/vaporvee/discord-sdk-godot/assets/80621863/6d2c7a54-bfc9-4c8d-955a-40fa5c9e8c74)About MacOS Support](https://github.com/vaporvee/discord-sdk-godot/wiki/Building#macos-support)**<br><br>
