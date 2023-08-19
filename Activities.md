@@ -55,7 +55,8 @@ discord_sdk.connect("activity_join",_on_activity_join)
 func _on_activity_join(secret):
 ```
 The Signal fires when someone joins your Activity via an invite or join button in Discord.<br>
-**Given variable:** `String secret` Send the secret to your custom system to generate the other party values and make them the same as the target user.
+**Given variable:** `String secret`<br>
+Send the secret to your custom system to generate the other party values and make them the same as the target user.
 <br>
 <br>
 ### Activity spectate
@@ -68,7 +69,8 @@ discord_sdk.connect("activity_spectate",_on_activity_spectate)
 func _on_activity_spectate(secret):
 ```
 The Signal fires when someone spectates your Activity via an invite or spectate button in Discord.<br>
-**Given variable:** `String secret` Send the secret to your custom system to generate the other party values and make them the same as the target user.
+**Given variable:** `String secret` <br>
+Send the secret to your custom system to generate the other party values and make them the same as the target user.
 # Methods
 ### Refresh
 After setting any variables you have to reload the SDK with this method
@@ -76,7 +78,15 @@ After setting any variables you have to reload the SDK with this method
 discord_sdk.refresh()
 ```
 ### Clear
-Disables the Activity comepletely and clears any discord_sdk related variables.
+Disables the Activity.
 ```gdscript
-discord_sdk.clear()
+discord_sdk.clear(reset_values)
+```
+**Taken variable:** `bool reset_values` **Standard value:** `false`<br>
+When turning `reset_values` to `true` it completely clears the whole activity with its app_id and other values.
+
+### Unclear
+Reenables the before cleared Activity. Only works with `discord_sdk.clear(reset_values = false)`(default).
+```gdscript
+discord_sdk.unclear()
 ```
