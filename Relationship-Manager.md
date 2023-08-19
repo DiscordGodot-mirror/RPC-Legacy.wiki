@@ -41,3 +41,18 @@ func _on_updated_relationship(relationship):
 The Signal fires when a user in the Relationships list of the current user updated any user information.<br>
 For example activity details update, avatar update, username update, online, offline etc...<br>
 **Given variable:** `Dictionary relationship`
+# Methods
+### Get relationship
+Returns the relationship between the current user and the `user_id`
+```gdscript
+discord_sdk.get_relationship(user_id)
+```
+**Taken variable:** `int user_id`
+**Given variable:** `Dictionary relationship`
+
+### Get all relationships
+Returns all relationships the current user has. Warning: this will be many! (if not I'm sorry xD)
+```gdscript
+discord_sdk.get_all_relationships()
+```
+**Given variable:** `Dictionary relationship` 
