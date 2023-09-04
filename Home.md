@@ -18,6 +18,7 @@ discord_sdk.app_id = #<your Application ID>
 5. Create an Application under https://discord.com/developers/applications and get the Application ID
 6. While you're here, head to the "OAuth2" section of your application and add `http://127.0.0.1` as a redirect URI for your application.<br><sub>(Discord says you should do that but it doesn't change anything)</sub>
 7. (optional) Set images under "Rich Presence" and "Art Assets" and remember the keys
+8. Create a gdscript wich gets run for example at startup wich looks something like the following
 ```gdscript
 extends Node
 
