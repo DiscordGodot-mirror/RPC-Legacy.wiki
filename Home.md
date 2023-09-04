@@ -24,7 +24,6 @@ extends Node
 
 func _ready():
 	discord_sdk.app_id = 1099618430065324082 # Application ID
-	print("Discord working: " + str(discord_sdk.get_is_discord_working())) # A boolean if everything worked
 	discord_sdk.details = "A demo activity by vaporvee#1231"
 	discord_sdk.state = "Checkpoint 23/23"
 	
@@ -38,6 +37,7 @@ func _ready():
 
 	discord_sdk.refresh() # Always refresh after changing the values!
 
+	print("Discord working: " + str(discord_sdk.get_is_discord_working())) # A boolean if everything worked
 ```
 **Then it will look similar to this:**
 
