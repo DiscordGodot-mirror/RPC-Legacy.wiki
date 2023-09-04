@@ -36,8 +36,6 @@ func _ready():
 	# discord_sdk.end_timestamp = int(Time.get_unix_time_from_system()) + 3600 # +1 hour in unix time / "01:00 remaining"
 
 	discord_sdk.refresh() # Always refresh after changing the values!
-
-	print("Discord working: " + str(discord_sdk.get_is_discord_working())) # A boolean if everything worked
 ```
 **Then it will look similar to this:**
 
