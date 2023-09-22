@@ -24,7 +24,7 @@ extends Node
 
 func _ready():
 	discord_sdk.app_id = 1099618430065324082 # Application ID
-	discord_sdk.details = "A demo activity by vaporvee#1231"
+	discord_sdk.details = "A demo activity by vaporvee"
 	discord_sdk.state = "Checkpoint 23/23"
 	
 	discord_sdk.large_image = "example_game" # Image key from "Art Assets"
