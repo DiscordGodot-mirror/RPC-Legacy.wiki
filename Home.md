@@ -39,6 +39,6 @@ func _ready():
 ```
 **Then it will look similar to this:**
 
-<img src="https://raw.githubusercontent.com/vaporvee/discord-sdk-godot/55f045ae25b785f0df75cc3e5fd56ef96aabb559/project/assets/ActivityPreview.svg">
+<img src="https://raw.githubusercontent.com/vaporvee/discord-sdk-godot/main/project/assets/ActivityPreview.svg">
 
 [**Try a built demo**](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/Demo-Export.zip)<br><br>
