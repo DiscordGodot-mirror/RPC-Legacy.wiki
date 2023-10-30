@@ -33,7 +33,8 @@ scons target=template_release
 python release.py
 ```
 # MacOS Support
-⚠️ MacOS is supported but not included in this project releases.<br>
-You have to build it yourself because signing costs money we don't want to pay currently.<br>
-You have to sign the binding dylib to use it. The official Discord Game SDK dylib is already signed by Discord. <br>
-It should be possible to run the dylib for testing before signing it but i haven't tested it yet.<br>
+> **Warning**
+> MacOS is supported but not included in this project releases.
+> You have to build it yourself because signing costs money we don't want to pay currently.
+> You have to sign the binding dylib to use it. The official Discord Game SDK dylib is already signed by Discord.
+> It should be possible to run the dylib for testing before signing it but i haven't tested it yet.
