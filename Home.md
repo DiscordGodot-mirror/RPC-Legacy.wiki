@@ -4,10 +4,11 @@
 **[![apple](https://github.com/vaporvee/discord-sdk-godot/assets/80621863/6d2c7a54-bfc9-4c8d-955a-40fa5c9e8c74)About MacOS Support](https://github.com/vaporvee/discord-sdk-godot/wiki/Building#macos-support)**<br><br>
 The plugin has been updated to Godot 4.1. The last 4.0.X release can be found here: https://github.com/vaporvee/discord-sdk-godot/releases/tag/2.3
 
-To use anthing in the SDK you first need to set the app_id/Application ID with
-```gdscript
-discord_sdk.app_id = #<your Application ID>
-```
+> **Note**
+> To use anthing in the SDK you first need to set the app_id/Application ID with
+> ```gdscript
+> discord_sdk.app_id = #<your Application ID>
+> ```
 
 # Quick start
 
