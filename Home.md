@@ -11,9 +11,9 @@ The plugin has been updated to Godot 4.1. The last 4.0.X release can be found he
 > ```
 
 # Quick start
-
-1. [Download the addon](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/ADDON-Discord-SDK-Godot.zip/)
-2. Put the `addons/` folder in your Godot project
+| Recommended | Manual |
+| ----------- | ------ |
+| 1. Open the AssetLib tab in your Godot Editor. <br> 2. Search for "discord" and install all the files from this plugin <img width="30px" src="https://raw.githubusercontent.com/vaporvee/discord-sdk-godot/main/project/assets/Logo_V2_Clyde.png"> | 1. [Download the addon](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/ADDON-Discord-SDK-Godot.zip/) <br> 2. Put the `addons/` folder in the root of your Godot project |
 3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". <br><sub>(Also adds DiscordSDKLoader autoload wich should be ignored. It needs to run in the background to comunicate with the Discord client)</sub>
 4. Restart your project with the window that should now appear. <br> 
 <img src="https://github.com/vaporvee/discord-sdk-godot/assets/80621863/620d90aa-6e76-4a80-980e-c8c57d8cfa58" width="200px"><br>
