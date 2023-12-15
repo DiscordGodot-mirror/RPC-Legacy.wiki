@@ -1,3 +1,6 @@
+> [!Warning] 
+> The Wiki isn't fully updated to version 1.0.0 yet! Biggest change is that `discord_sdk` got renamed to `DiscordSDK`
+
 > [!IMPORTANT] 
 > The GameSDK's Achievements, Applications, Voice, Images, Lobbies, Networking, Storage, and Store (purchases and discounts) features have been deprecated and will not be added. <br> However the rest is and will still be supported by Discord.
 
