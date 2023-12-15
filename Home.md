@@ -15,7 +15,8 @@ The plugin has been updated to Godot 4.1. The last 4.0.X release can be found he
 1. [Download the addon](https://github.com/vaporvee/discord-sdk-godot/releases/latest/download/ADDON-Discord-SDK-Godot.zip/)
 2. Put the `addons/` folder in your Godot project
 3. Enable the addon in your Project Settings under "Plugins" and "DiscordSDK". <br><sub>(Also adds DiscordSDKLoader autoload wich should be ignored. It needs to run in the background to comunicate with the Discord client)</sub>
-4. Restart your project
+4. Restart your project with the window that should now appear. <br> 
+<img src="https://github.com/vaporvee/discord-sdk-godot/assets/80621863/620d90aa-6e76-4a80-980e-c8c57d8cfa58" width="200px"><br>
 5. Create an Application under https://discord.com/developers/applications and get the Application ID
 6. While you're here, head to the "OAuth2" section of your application and add `http://127.0.0.1` as a redirect URI for your application.<br><sub>(Discord says you should do that but it doesn't change anything)</sub>
 7. (optional) Set images under "Rich Presence" and "Art Assets" and remember the keys
