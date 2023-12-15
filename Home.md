@@ -7,7 +7,7 @@ The plugin has been updated to Godot 4.1. The last 4.0.X release can be found he
 > **Note**
 > To use anthing in the SDK you first need to set the app_id/Application ID with
 > ```gdscript
-> discord_sdk.app_id = #<your Application ID>
+> DiscordSDK.app_id = #<your Application ID>
 > ```
 
 # Quick start
@@ -25,19 +25,19 @@ The plugin has been updated to Godot 4.1. The last 4.0.X release can be found he
 extends Node
 
 func _ready():
-	discord_sdk.app_id = 1099618430065324082 # Application ID
-	discord_sdk.details = "A demo activity by vaporvee"
-	discord_sdk.state = "Checkpoint 23/23"
+	DiscordSDK.app_id = 1099618430065324082 # Application ID
+	DiscordSDK.details = "A demo activity by vaporvee"
+	DiscordSDK.state = "Checkpoint 23/23"
 	
-	discord_sdk.large_image = "example_game" # Image key from "Art Assets"
-	discord_sdk.large_image_text = "Try it now!"
-	discord_sdk.small_image = "boss" # Image key from "Art Assets"
-	discord_sdk.small_image_text = "Fighting the end boss! D:"
+	DiscordSDK.large_image = "example_game" # Image key from "Art Assets"
+	DiscordSDK.large_image_text = "Try it now!"
+	DiscordSDK.small_image = "boss" # Image key from "Art Assets"
+	DiscordSDK.small_image_text = "Fighting the end boss! D:"
 
-	discord_sdk.start_timestamp = int(Time.get_unix_time_from_system()) # "02:46 elapsed"
-	# discord_sdk.end_timestamp = int(Time.get_unix_time_from_system()) + 3600 # +1 hour in unix time / "01:00:00 remaining"
+	DiscordSDK.start_timestamp = int(Time.get_unix_time_from_system()) # "02:46 elapsed"
+	# DiscordSDK.end_timestamp = int(Time.get_unix_time_from_system()) + 3600 # +1 hour in unix time / "01:00:00 remaining"
 
-	discord_sdk.refresh() # Always refresh after changing the values!
+	DiscordSDK.refresh() # Always refresh after changing the values!
 ```
 **Then it will look similar to this:**
 
