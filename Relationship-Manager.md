@@ -21,7 +21,7 @@ Type: `Dictionary`
 ### Relationship init
 **Connect it with:**
 ```gdscript
-discord_sdk.connect("relationships_init",_on_relationships_init)
+DiscordSDK.connect("relationships_init",_on_relationships_init)
 ```
 **Add it in your gdscript as function:**
 ```gdscript
@@ -32,7 +32,7 @@ The Signal fires when Discord is ready to offer relationship information.<br>
 ### Updated relationship
 **Connect it with:**
 ```gdscript
-discord_sdk.connect("updated_relationship",_on_updated_relationship)
+DiscordSDK.connect("updated_relationship",_on_updated_relationship)
 ```
 **Add it in your gdscript as function:**
 ```gdscript
@@ -45,7 +45,7 @@ For example activity details update, avatar update, username update, online, off
 ### Get relationship
 Returns the relationship between the current user and the `user_id`
 ```gdscript
-discord_sdk.get_relationship(user_id)
+DiscordSDK.get_relationship(user_id)
 ```
 **Taken variable:** `int user_id`<br>
 **Given variable:** `Dictionary relationship`
@@ -53,6 +53,6 @@ discord_sdk.get_relationship(user_id)
 ### Get all relationships
 Returns all relationships the current user has. Warning: this will be many! (if not I'm sorry xD)
 ```gdscript
-discord_sdk.get_all_relationships()
+DiscordSDK.get_all_relationships()
 ```
 **Given variable:** `Dictionary relationship` 
