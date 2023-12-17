@@ -11,6 +11,12 @@
 > ```
 
 # Methods 
+## Run callbacks
+```gdscript
+func _process(_delta):
+    DiscordSDK.run_callbacks()
+```
+This runs normaly inside the Autoload `DiscordSDKLoader` wich should be automatically added by the plugin. If not this needs to be added to use most features of the plugin. In older versions of the plguin known as `discord_sdk.coreupdate()`.
 ## Register game
 ### Register Steam
 Registers your game's Steam app id for the protocol `steam://run-game-id/<id>` when you are shipping your game on steam. Used when Discord wants to launch your game or to push the Discord overlay to your game.
