@@ -3,7 +3,7 @@
 
 **[![apple](https://github.com/vaporvee/discord-sdk-godot/assets/80621863/6d2c7a54-bfc9-4c8d-955a-40fa5c9e8c74)About MacOS Support](https://github.com/vaporvee/discord-sdk-godot/wiki/Building#macos-support)**<br>
 > [!WARNING]
-> The plugin only works for 4.2 and above for the current version
+> The plugin only works with 4.2 and above for the current version
 
 > [!NOTE]
 > To make anything work in the plugin make sure to run
