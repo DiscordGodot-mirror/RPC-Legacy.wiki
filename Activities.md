@@ -1,3 +1,5 @@
+> [!Note] 
+> Make sure to run `DiscordSDK.run_callbacks()` in a `_process(delta)` function. This happens normaly inside the Autoload wich should be automatically added by the plugin.
 # Variables
 
 Anything of course begins with `DiscordSDK.` e.g. `DiscordSDK.app_id = <your Application ID>`
