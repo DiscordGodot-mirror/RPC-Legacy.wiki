@@ -1,6 +1,6 @@
 # Variables
 
-Anything of course begins with `discord_sdk.` e.g. `discord_sdk.app_id = <your Application ID>`
+Anything of course begins with `DiscordSDK.` e.g. `DiscordSDK.app_id = <your Application ID>`
 ### Rich presence
 
 | Name | Type | Description |
@@ -35,7 +35,7 @@ The values can be pretty anything since there is no lobby system in the SDK anym
 ### Activity join request
 **Connect it with:**
 ```gdscript
-discord_sdk.connect("activity_join_request",_on_activity_join_request)
+DiscordSDK.connect("activity_join_request",_on_activity_join_request)
 ```
 **Add it in your gdscript as function:**
 ```gdscript
@@ -48,7 +48,7 @@ The Signal fires when someone requests to join your Activity via an request join
 ### Activity join
 **Connect it with:**
 ```gdscript
-discord_sdk.connect("activity_join",_on_activity_join)
+DiscordSDK.connect("activity_join",_on_activity_join)
 ```
 **Add it in your gdscript as function:**
 ```gdscript
@@ -62,7 +62,7 @@ Send the secret to your custom system to generate the other party values and mak
 ### Activity spectate
 **Connect it with:**
 ```gdscript
-discord_sdk.connect("activity_spectate",_on_activity_spectate)
+DiscordSDK.connect("activity_spectate",_on_activity_spectate)
 ```
 **Add it in your gdscript as function:**
 ```gdscript
@@ -75,18 +75,18 @@ Send the secret to your custom system to generate the other party values and mak
 ### Refresh
 After setting any variables you have to reload the SDK with this method
 ```gdscript
-discord_sdk.refresh()
+DiscordSDK.refresh()
 ```
 ### Clear
 Disables the Activity.
 ```gdscript
-discord_sdk.clear(reset_values)
+DiscordSDK.clear(reset_values)
 ```
 **Taken variable:** `bool reset_values` **Standard value:** `false`<br>
 When turning `reset_values` to `true` it completely clears the whole activity with its app_id and other values.
 
 ### Unclear
-Reenables the before cleared Activity. Only works with `discord_sdk.clear(reset_values = false)`(default).
+Reenables the before cleared Activity. Only works with `DiscordSDK.clear(reset_values = false)`(default).
 ```gdscript
-discord_sdk.unclear()
+DiscordSDK.unclear()
 ```
