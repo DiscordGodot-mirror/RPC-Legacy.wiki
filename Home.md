@@ -5,7 +5,7 @@
 > [!WARNING]
 > The plugin only works with 4.2 and above for the current version
 
-> [!WARNING]
+> [!NOTE]
 > To make anything work in the plugin make sure to run
 > ```gdscript
 >func _process(_delta):
