@@ -4,14 +4,14 @@
 **[![apple](https://github.com/vaporvee/discord-sdk-godot/assets/80621863/6d2c7a54-bfc9-4c8d-955a-40fa5c9e8c74)About MacOS Support](https://github.com/vaporvee/discord-sdk-godot/wiki/Building#macos-support)**<br><br>
 The plugin has been updated to Godot 4.1. The last 4.0.X release can be found here: https://github.com/vaporvee/discord-sdk-godot/releases/tag/2.3
 
-> [!NOTE]
+> [!WARNING]
 > To make anything work in the plugin make sure to run
 > ```gdscript
 >func _process(_delta):
 >     DiscordSDK.run_callbacks()
 > ```
-> This happens normaly inside the Autoload wich should be automatically added by the plugin.
-> Something that does not get added automatically is your `app_id`. It is also mandatory to be able to use anything in the plugin.
+> This happens normaly inside the Autoload wich should be automatically added by the plugin. <br>
+> Something that does **not get added automatically** is your `app_id`. It is also mandatory to be able to use anything in the plugin.
 > ```gdscript
 > DiscordSDK.app_id = #<your Application ID>
 > ```
