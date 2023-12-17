@@ -1,4 +1,6 @@
-UNDER CONSTRUCTION
+> [!Note] 
+> Make sure to run `DiscordSDK.run_callbacks()` in a `_process(delta)` function to make anything work. This happens normaly inside the Autoload wich should be automatically added by the plugin.
+
 # Variables
 
 ### relationship
