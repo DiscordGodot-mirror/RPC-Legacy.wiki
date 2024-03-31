@@ -1,1 +1,1 @@
-# WIKI MOVED <br> [CLICK HERE👋](https://vaporvee.com/docs/discord-sdk-godot)
+# WIKI MOVED <br> [CLICK HERE👋](https://vaporvee.com/docs/discord-rpc-godot)
